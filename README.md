@@ -1,3 +1,3 @@
 # Belajar_Kolaborasi_Git
 
-halo nama saya yusuf second
+Status: Repository ini dikelola oleh owner yusufsecond.
